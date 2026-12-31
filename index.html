@@ -583,7 +583,69 @@
         color: var(--gold);
       }
 
+      /* ── Blog ── */
+      .blog-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-bottom: 36px;
+      }
+
+      .blog-card {
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        border: 1px solid var(--light-border);
+        border-top: 3px solid var(--gold);
+        border-radius: 0;
+        padding: 26px 24px;
+        color: var(--dark);
+        text-decoration: none;
+        transition: box-shadow 0.2s;
+      }
+
+      .blog-card:hover,
+      .blog-card:focus-visible {
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+      }
+
+      .blog-card h3 {
+        font-size: 1.12rem;
+        font-weight: 600;
+        line-height: 1.3;
+        color: var(--navy);
+        margin-bottom: 10px;
+      }
+
+      .blog-card p {
+        font-family: arial, sans-serif;
+        font-size: 0.9rem;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      .blog-more {
+        font-family: arial, sans-serif;
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--navy);
+        text-underline-offset: 4px;
+      }
+
       /* ── Responsive ── */
+      @media (max-width: 900px) {
+        .blog-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .blog-grid {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+      }
+
       @media (max-width: 600px) {
         .hero-content {
           padding: 60px 20px;
@@ -961,6 +1023,44 @@
       </div>
     </section>
 
+    <!-- Blog -->
+    <section id="blog">
+      <p class="section-label">From Our Blog</p>
+      <h2 class="section-heading">Read Before You Come</h2>
+      <p class="section-intro">
+        Plain answers to common estate planning questions, from the DeCosimo Law blog.
+      </p>
+
+      <div class="blog-grid">
+        <a class="blog-card" href="https://www.decosimolaw.com/blog/the-real-cost-to-your-family-of-failed-estate-planning-having-no-estate-plan-at-all">
+          <h3>What Happens If You Die Without an Estate Plan in California?</h3>
+          <p>Probate court, who inherits, and who raises minor children.</p>
+        </a>
+        <a class="blog-card" href="https://www.decosimolaw.com/blog/the-real-cost-to-your-family-of-failed-estate-planning-relying-on-a-will-alone">
+          <h3>Is a Will Enough in California?</h3>
+          <p>What a will leaves uncovered, and how it fits into a fuller plan.</p>
+        </a>
+        <a class="blog-card" href="https://www.decosimolaw.com/blog/a-power-of-attorney-may-not-be-what-you-think">
+          <h3>Power of Attorney in California: What It Does and When It Ends</h3>
+          <p>What your agent can do, and how the main types differ.</p>
+        </a>
+        <a class="blog-card" href="https://www.decosimolaw.com/blog/how-you-hold-title-in-california-and-why-it-can-make-or-break-your-estate-plan">
+          <h3>How to Hold Title to a Home in California</h3>
+          <p>Joint tenancy, community property and living trusts compared.</p>
+        </a>
+        <a class="blog-card" href="https://www.decosimolaw.com/blog/common-estate-planning-questions-part-1-of-2-on-how-to-handle-your-assets">
+          <h3>Joint Ownership, TOD, or Trust?</h3>
+          <p>How each one passes assets to your family, and where it can go wrong.</p>
+        </a>
+        <a class="blog-card" href="https://www.decosimolaw.com/blog/estate-tax-exemption-2026-california">
+          <h3>The Federal Estate Tax Exemption Jumps to $15 Million in 2026</h3>
+          <p>What it means for your California trust.</p>
+        </a>
+      </div>
+
+      <a class="blog-more" href="https://www.decosimolaw.com/blog">See All Articles &rarr;</a>
+    </section>
+
     <!-- Contact CTA -->
     <div class="contact-section">
       <section>
@@ -1000,7 +1100,9 @@
         target="_blank"
         style="color: var(--gold); text-decoration: underline"
         >View DeCosimo Law events</a
-      ><br />
+      >
+      &nbsp;·&nbsp;
+      <a href="https://www.decosimolaw.com/blog" style="color: var(--gold); text-decoration: underline">Estate planning blog</a><br />
       <a href="mailto:support@decosimolaw.com">support@decosimolaw.com</a>
       &nbsp;·&nbsp;
       <a href="https://decosimolaw.com" target="_blank">decosimolaw.com</a>
